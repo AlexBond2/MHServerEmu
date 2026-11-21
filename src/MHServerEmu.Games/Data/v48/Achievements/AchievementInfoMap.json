@@ -20709,9 +20709,9 @@
     "CompletedStr": 0,
     "RewardStr": 7890037489851007511,
     "IconPathAssetId": 14285033522165191889,
-    "Score": 0,
-    "CategoryStr": 3658722362930364874,
-    "SubCategoryStr": 5325232922706337363,
+    "Score": 10,
+    "CategoryStr": 186339804993215046,
+    "SubCategoryStr": 12257970493073586044,
     "DisplayOrder": 0,
     "VisibleState": 1,
     "EvaluationType": 1,
@@ -20722,7 +20722,7 @@
     "PublishedDateUS": 14050111720000000,
     "PartyVisible": false,
     "Context": {
-      "RewardPrototype": 0,
+      "RewardPrototype": -2712149361056714598,
       "EventData": [
         {
           "Prototype": 2175181880021943801,
@@ -27928,9 +27928,9 @@
     "CompletedStr": 0,
     "RewardStr": 6101680161363419055,
     "IconPathAssetId": 13412000781402903968,
-    "Score": 0,
-    "CategoryStr": 3658722362930364874,
-    "SubCategoryStr": 5325232922706337363,
+    "Score": 10,
+    "CategoryStr": 186339804993215046,
+    "SubCategoryStr": 11498434852746760660,
     "DisplayOrder": 0,
     "VisibleState": 1,
     "EvaluationType": 1,
@@ -27941,7 +27941,7 @@
     "PublishedDateUS": 14144172270000000,
     "PartyVisible": false,
     "Context": {
-      "RewardPrototype": 0,
+      "RewardPrototype": -2712149361056714598,
       "EventData": [
         {
           "Prototype": 1997576285087008297,
