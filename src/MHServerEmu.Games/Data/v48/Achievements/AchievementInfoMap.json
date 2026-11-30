@@ -5952,7 +5952,7 @@
       "RewardPrototype": 0,
       "EventData": [
         {
-          "Prototype": -5171018119897212736,
+          "Prototype": -2533839630372757783,
           "IncludeChildren": true
         }
       ],
@@ -6049,12 +6049,12 @@
     "CompletedStr": 0,
     "RewardStr": 1529695211812146822,
     "IconPathAssetId": 5905610437263168426,
-    "Score": 0,
-    "CategoryStr": 3658722362930364874,
-    "SubCategoryStr": 13922943635600438377,
+    "Score": 10,
+    "CategoryStr": 186339804993215046,
+    "SubCategoryStr": 12257970493073586044,
     "DisplayOrder": 203,
     "VisibleState": 1,
-    "EvaluationType": 3,
+    "EvaluationType": 1,
     "EventType": 9,
     "Threshold": 1961,
     "DependentAchievementId": 0,
@@ -6062,7 +6062,7 @@
     "PublishedDateUS": 14126989260000000,
     "PartyVisible": false,
     "Context": {
-      "RewardPrototype": 0,
+      "RewardPrototype": -2712149361056714598,
       "EventData": [
         {
           "Prototype": 6147396268081089629,
@@ -6317,7 +6317,7 @@
       "RewardPrototype": -2712149361056714598,
       "EventData": [
         {
-          "Prototype": 7932269258983540267,
+          "Prototype": 8473609552608167468,
           "IncludeChildren": false
         },
         {
@@ -6328,7 +6328,7 @@
       "EventContext": [
         {
           "ContextType": 4,
-          "Prototype": 3076038018550867337,
+          "Prototype": -173568801515567506,
           "IncludeChildren": false
         }
       ]
@@ -20711,7 +20711,7 @@
     "IconPathAssetId": 14285033522165191889,
     "Score": 10,
     "CategoryStr": 186339804993215046,
-    "SubCategoryStr": 12257970493073586044,
+    "SubCategoryStr": 13017506133400411428,
     "DisplayOrder": 0,
     "VisibleState": 1,
     "EvaluationType": 1,
@@ -26350,7 +26350,7 @@
       "RewardPrototype": 0,
       "EventData": [
         {
-          "Prototype": -1115732040112595217,
+          "Prototype": -377057254540632441,
           "IncludeChildren": true
         }
       ],
@@ -57402,7 +57402,7 @@
       "RewardPrototype": 0,
       "EventData": [
         {
-          "Prototype": -572776456530092306,
+          "Prototype": -8282893994448314643,
           "IncludeChildren": true
         }
       ],
@@ -71342,6 +71342,11 @@
         {
           "ContextType": 0,
           "Prototype": -1870080303774693903,
+          "IncludeChildren": false
+        },
+        {
+          "ContextType": 1,
+          "Prototype": 270160988740327126,
           "IncludeChildren": false
         }
       ]

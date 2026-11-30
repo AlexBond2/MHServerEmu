@@ -288,7 +288,7 @@
     "en_us": "Own all of Iron Man's #purplecard#Unique Items#/purplecard#."
   },
   "284522232887277858": {
-    "en_us": "Reaver Knockabouts"
+    "en_us": "Reaver Blitzkriegs"
   },
   "286059652283881662": {
     "en_us": "The Tendrils of Limbo"
@@ -972,7 +972,7 @@
     "en_us": "Reward: Coffer of Achievement"
   },
   "983436025603703370": {
-    "en_us": "As Magneto, defeat 8 different #purplecard#human super villains#/purplecard# in a #purplecard#Terminal#/purplecard# on #purplecard#Cosmic#/purplecard# difficulty."
+    "en_us": "As Magneto, defeat every #purplecard#human supervillain#/purplecard# in a #purplecard#Cosmic Terminal#/purplecard#."
   },
   "984973442852823526": {
     "en_us": "As X-23, reach #purplecard#level 60#/purplecard#."
@@ -1491,7 +1491,7 @@
     "en_us": "Internal Debate"
   },
   "1529695211812146822": {
-    "en_us": ""
+    "en_us": "Reward: Omega Experience Orb"
   },
   "1531232629061266978": {
     "en_us": "Use your Ultimate Power to contact the #purplecard#Nova Corps#/purplecard# from elsewhere in the galaxy to assist you 20 times."
@@ -1587,7 +1587,7 @@
     "en_us": "Juggernaut"
   },
   "1637102147495897866": {
-    "en_us": "Omega-Level"
+    "en_us": "Omega Level"
   },
   "1638639564745018022": {
     "en_us": "Reward: Omega Experience Orb"
@@ -4320,7 +4320,7 @@
     "en_us": "No wait, NOW this is Journalism"
   },
   "4501066252217600566": {
-    "en_us": "As Magik, defeat #purplecard#Mr. Sinister#/purplecard# and his #purplecard#clones#/purplecard# in #purplecard#X-Defense#/purplecard# 5 times each using #purplecard#Seven League Step#/purplecard# as the finishing blow."
+    "en_us": "As Magik, defeat #purplecard#Mister Sinister#/purplecard# and his #purplecard#clones#/purplecard# in #purplecard#X-Defense#/purplecard# 5 times each using #purplecard#Seven League Step#/purplecard# as the finishing blow."
   },
   "4502603671614204370": {
     "en_us": "Weapon Destruction"
@@ -4455,7 +4455,7 @@
     "en_us": "Iceman"
   },
   "4634006220530479927": {
-    "en_us": "Show mutant and humankind alike why you are to be feared by completing 12 different #purplecard#Terminal Bounty Missions#/purplecard#."
+    "en_us": "Show mutant and humankind alike why you are to be feared by completing each #purplecard#Cosmic Bounty Mission#/purplecard#."
   },
   "4635543639927083731": {
     "en_us": "Show Them How It's Done"
@@ -6141,7 +6141,7 @@
     "en_us": "Master Splinters"
   },
   "6422363551165552031": {
-    "en_us": "As Captain Marvel, make 1,968 #purplecard#Mercenaries#/purplecard# respect your rank of Major by defeating them in the #purplecard#Taskmaster Institute Terminal#/purplecard# using #purplecard#melee powers#/purplecard# as the finishing blow."
+    "en_us": "As Captain Marvel, make 1,968 #purplecard#Mercenaries#/purplecard# respect your rank of Major by defeating them in #purplecard#Cosmic Taskmaster Terminal#/purplecard# using #purplecard#melee powers#/purplecard# as the finishing blow."
   },
   "6423900968414672187": {
     "en_us": "Reward: Protector's Commendation"
@@ -7020,7 +7020,7 @@
     "en_us": "Reward: Omega Experience Orb"
   },
   "7296993215569212887": {
-    "en_us": "Reaver Maniacs"
+    "en_us": "Reaver Psychotics"
   },
   "7298530634965816691": {
     "en_us": "Suits and Scrubs"
@@ -8157,7 +8157,7 @@
     "en_us": "Castle Doom"
   },
   "8483081764132802135": {
-    "en_us": "Paralegal's Paraphernalia"
+    "en_us": "Paralegal Paraphernalia"
   },
   "8486156598631042447": {
     "en_us": "Age of Apocalypse Helmet"
@@ -8904,7 +8904,7 @@
     "en_us": "Opening Shot"
   },
   "9302636180726694816": {
-    "en_us": "Mr. Sinister"
+    "en_us": "Mister Sinister"
   },
   "9305711017372418776": {
     "en_us": "Herald of Ash"
@@ -9549,7 +9549,7 @@
     "en_us": "Reward: Coffer of Achievement"
   },
   "9962451975910337232": {
-    "en_us": "As Punisher, defeat 20 supervillains using the #purplecard#Davy Crockett#/purplecard# as the finishing blow."
+    "en_us": "As Punisher, equip the #purplecard#Davy Crockett Nuclear Device Unique#/purplecard# to defeat 20 #purplecard#supervillains#/purplecard# using the #purplecard#Davy Crockett#/purplecard# as the finishing blow."
   },
   "9963989393159457388": {
     "en_us": "Level 50 Achieved!"
@@ -11586,7 +11586,7 @@
     "en_us": "Reward: Omega Experience Orb"
   },
   "12138264212954422808": {
-    "en_us": "As Moon Knight, enact the bloody will of Khonshu by defeating 1,975 enemies using #purplecard#Cestus Uppercut#/purplecard# or #purplecard#Spiked Gauntlets#/purplecard# as the finishing blow."
+    "en_us": "As Moon Knight, enact the bloody will of Khonshu by defeating 1,975 enemies using #purplecard#Cestus Gauntlet Punch#/purplecard# or #purplecard#Spiked Gauntlets#/purplecard# as the finishing blow."
   },
   "12139801632351026612": {
     "en_us": "Clobberin' Time"
@@ -13297,9 +13297,6 @@
   },
   "13899219817001307785": {
     "en_us": "Scarlet Witch"
-  },
-  "13922943635600438377": {
-    "en_us": "Enemies"
   },
   "13926018472246162337": {
     "en_us": "Reward: Coffer of Achievement"
@@ -15609,7 +15606,7 @@
     "en_us": "Superior Tech"
   },
   "16330481342342282349": {
-    "en_us": "Reaver Berserkers"
+    "en_us": "Reaver Savages"
   },
   "16332018761738886153": {
     "en_us": "Anti-Elitism"
@@ -15855,7 +15852,7 @@
     "en_us": "Drax Attacks!"
   },
   "16595155138428859569": {
-    "en_us": "As Punisher, defeat#purplecard# Doctor Doom#/purplecard# in a #purplecard#Terminal#/purplecard# using #purplecard#Magnum#/purplecard# as the finishing blow. Count those shots."
+    "en_us": "As Punisher, defeat#purplecard# Doctor Doom#/purplecard# in a #purplecard#Cosmic Terminal#/purplecard# while using #purplecard#Magnum#/purplecard# as the finishing blow. Count those shots."
   },
   "16596692555677979725": {
     "en_us": "Reach #purplecard#level 30#/purplecard# with any hero."
@@ -16533,7 +16530,7 @@
     "en_us": "Black Panther"
   },
   "17303293436787489665": {
-    "en_us": "As Jean Grey, defeat 20 #purplecard#super villains#/purplecard# using #purplecard#Dark Phoenix#/purplecard# as the finishing blow."
+    "en_us": "As Jean Grey, defeat 20 #purplecard#supervillains#/purplecard# while in #purplecard#Dark Phoenix form#/purplecard#."
   },
   "17304830854036609821": {
     "en_us": "Reward: Omega Experience Orb"
@@ -16581,7 +16578,7 @@
     "en_us": "Get #purplecard#10 Heroes#/purplecard# to Level 60."
   },
   "17357765613253925265": {
-    "en_us": "As Rocket Raccoon, redirect #purplecard#Groot#/purplecard# to #purplecard#defeat#/purplecard# enemies 50 times."
+    "en_us": "As Rocket Raccoon, redirect #purplecard#Groot#/purplecard# to attack enemies 50 times."
   },
   "17359303032650529069": {
     "en_us": "Reward: Omega Experience Orb"
@@ -17100,7 +17097,7 @@
     "en_us": "Reward: Omega Experience Orb"
   },
   "17899412545567524601": {
-    "en_us": "As Magneto, assist your old friend Charles Xavier by protecting his mansion and reach #purplecard#Wave 25#/purplecard# in #purplecard#X-Defense#/purplecard#."
+    "en_us": "As Magneto, assist your old friend Charles Xavier by defending his mansion from #purplecard#25 consecutive waves#/purplecard# of enemiesin #purplecard#X-Defense#/purplecard#."
   },
   "17900949964964128405": {
     "en_us": "Natasha's S.H.I.E.L.D. Gauntlets"
