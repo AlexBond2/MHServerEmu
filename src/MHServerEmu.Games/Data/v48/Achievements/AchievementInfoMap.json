@@ -25503,7 +25503,7 @@
   },
   {
     "Id": 845,
-    "Enabled": false,
+    "Enabled": true,
     "ParentId": 0,
     "Name": 6973234991268839599,
     "InProgressStr": 9374019955523386724,
@@ -25514,14 +25514,30 @@
     "CategoryStr": 6439275147348324691,
     "SubCategoryStr": 6819042967511737383,
     "DisplayOrder": 0,
-    "VisibleState": 2,
+    "VisibleState": 1,
     "EvaluationType": 1,
     "EventType": 5,
     "Threshold": 1,
     "DependentAchievementId": 0,
     "UIProgressDisplayOption": 0,
-    "PublishedDateUS": 0,
-    "PartyVisible": false
+    "PublishedDateUS": 14230520070000000,
+    "PartyVisible": false,
+    "Context": {
+      "RewardPrototype": -4330237116156996991,
+      "EventData": [
+        {
+          "Prototype": -2994638437084816954,
+          "IncludeChildren": false
+        }
+      ],
+      "EventContext": [
+        {
+          "ContextType": 4,
+          "Prototype": -173568801515567506,
+          "IncludeChildren": false
+        }
+      ]
+    }
   },
   {
     "Id": 846,
@@ -74470,7 +74486,7 @@
   },
   {
     "Id": 2442,
-    "Enabled": false,
+    "Enabled": true,
     "ParentId": 0,
     "Name": 5227050494812274551,
     "InProgressStr": 12239521477494209580,
@@ -74481,14 +74497,30 @@
     "CategoryStr": 6439275147348324691,
     "SubCategoryStr": 6819042967511737383,
     "DisplayOrder": 0,
-    "VisibleState": 2,
+    "VisibleState": 1,
     "EvaluationType": 1,
     "EventType": 5,
     "Threshold": 1,
     "DependentAchievementId": 0,
     "UIProgressDisplayOption": 1,
-    "PublishedDateUS": 0,
-    "PartyVisible": false
+    "PublishedDateUS": 14230653670000000,
+    "PartyVisible": false,
+    "Context": {
+      "RewardPrototype": -5125583918845848951,
+      "EventData": [
+        {
+          "Prototype": 8137666156696572571,
+          "IncludeChildren": false
+        }
+      ],
+      "EventContext": [
+        {
+          "ContextType": 4,
+          "Prototype": 4390664077473941109,
+          "IncludeChildren": false
+        }
+      ]
+    }
   },
   {
     "Id": 2443,
@@ -79527,7 +79559,7 @@
   },
   {
     "Id": 2612,
-    "Enabled": false,
+    "Enabled": true,
     "ParentId": 0,
     "Name": 10461926074045429512,
     "InProgressStr": 17474397056727364541,
@@ -79544,8 +79576,24 @@
     "Threshold": 1,
     "DependentAchievementId": 0,
     "UIProgressDisplayOption": 0,
-    "PublishedDateUS": 0,
-    "PartyVisible": false
+    "PublishedDateUS": 14097466800000000,
+    "PartyVisible": false,
+    "Context": {
+      "RewardPrototype": -497962396321893886,
+      "EventData": [
+        {
+          "Prototype": -8206098500402202457,
+          "IncludeChildren": false
+        }
+      ],
+      "EventContext": [
+        {
+          "ContextType": 4,
+          "Prototype": 6241304993423428637,
+          "IncludeChildren": false
+        }
+      ]
+    }
   },
   {
     "Id": 2613,
@@ -117081,7 +117129,7 @@
     "SubCategoryStr": 4342261976713137882,
     "DisplayOrder": 6,
     "VisibleState": 1,
-    "EvaluationType": 3,
+    "EvaluationType": 1,
     "EventType": 13,
     "Threshold": 365,
     "DependentAchievementId": 0,
