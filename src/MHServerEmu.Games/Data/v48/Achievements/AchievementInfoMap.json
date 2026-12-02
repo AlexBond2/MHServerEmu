@@ -10338,7 +10338,7 @@
       "EventContext": [
         {
           "ContextType": 4,
-          "Prototype": -7987236036509811071,
+          "Prototype": -3957816139492607976,
           "IncludeChildren": false
         }
       ]
@@ -11122,7 +11122,7 @@
       "RewardPrototype": -2712149361056714598,
       "EventData": [
         {
-          "Prototype": 7561051537681948549,
+          "Prototype": 3787229464289155314,
           "IncludeChildren": true
         }
       ],
@@ -12628,7 +12628,7 @@
         },
         {
           "ContextType": 7,
-          "Prototype": 1317226888129099647,
+          "Prototype": 5094395507457528422,
           "IncludeChildren": false
         }
       ]
@@ -23757,11 +23757,17 @@
       "RewardPrototype": 0,
       "EventData": [
         {
-          "Prototype": 6413551951231000295,
+          "Prototype": -4335029684530494403,
           "IncludeChildren": false
         }
       ],
-      "EventContext": []
+      "EventContext": [
+        {
+          "ContextType": 4,
+          "Prototype": -3957816139492607976,
+          "IncludeChildren": false
+        }
+      ]
     }
   },
   {
@@ -28152,7 +28158,7 @@
           "IncludeChildren": false
         },
         {
-          "Prototype": 5139473236558682281,
+          "Prototype": -8120338639676224942,
           "IncludeChildren": false
         }
       ],
@@ -28713,7 +28719,7 @@
         },
         {
           "ContextType": 7,
-          "Prototype": -7980299942898614864,
+          "Prototype": -6027004161937762156,
           "IncludeChildren": false
         }
       ]
@@ -34852,7 +34858,7 @@
       "RewardPrototype": 0,
       "EventData": [
         {
-          "Prototype": 3367483682214839913,
+          "Prototype": 4947160682219637862,
           "IncludeChildren": false
         }
       ],
@@ -47037,7 +47043,7 @@
     "InProgressStr": 14257463787087103701,
     "CompletedStr": 0,
     "RewardStr": 2823190696059487114,
-    "IconPathAssetId": 3561550664791365011,
+    "IconPathAssetId": 6334029144445556150,
     "Score": 50,
     "CategoryStr": 131867628526779446,
     "SubCategoryStr": 7144338611208714475,
@@ -49932,7 +49938,7 @@
       "RewardPrototype": -2712149361056714598,
       "EventData": [
         {
-          "Prototype": -4650502271122207651,
+          "Prototype": -4041565212566419977,
           "IncludeChildren": false
         },
         {
@@ -63722,7 +63728,7 @@
       "RewardPrototype": -2712149361056714598,
       "EventData": [
         {
-          "Prototype": 1437358282994615805,
+          "Prototype": -967501571070540220,
           "IncludeChildren": false
         }
       ],
@@ -63772,7 +63778,7 @@
         },
         {
           "ContextType": 7,
-          "Prototype": -7980299942898614864,
+          "Prototype": -6027004161937762156,
           "IncludeChildren": false
         }
       ]
@@ -69584,7 +69590,7 @@
         },
         {
           "ContextType": 4,
-          "Prototype": -7987236036509811071,
+          "Prototype": -3957816139492607976,
           "IncludeChildren": false
         }
       ]
@@ -72942,7 +72948,7 @@
       "RewardPrototype": 0,
       "EventData": [
         {
-          "Prototype": -7655450194226037140,
+          "Prototype": -3814236855955277865,
           "IncludeChildren": false
         }
       ],
@@ -78397,7 +78403,7 @@
       "RewardPrototype": 0,
       "EventData": [
         {
-          "Prototype": 6413551951231000295,
+          "Prototype": -4335029684530494403,
           "IncludeChildren": true
         }
       ],
@@ -78409,7 +78415,7 @@
         },
         {
           "ContextType": 4,
-          "Prototype": -7987236036509811071,
+          "Prototype": -3957816139492607976,
           "IncludeChildren": false
         }
       ]
@@ -88830,7 +88836,7 @@
           "IncludeChildren": true
         },
         {
-          "Prototype": 2804924564918574812,
+          "Prototype": 2813901091751011905,
           "IncludeChildren": false
         }
       ],
@@ -94236,7 +94242,7 @@
     "InProgressStr": 17911711890002936793,
     "CompletedStr": 0,
     "RewardStr": 12402938009041000028,
-    "IconPathAssetId": 16559258041456118,
+    "IconPathAssetId": 440121257639417296,
     "Score": 25,
     "CategoryStr": 10793371388886370876,
     "SubCategoryStr": 8772354244795236443,
@@ -94250,7 +94256,7 @@
     "PublishedDateUS": 14225304110000000,
     "PartyVisible": true,
     "Context": {
-      "RewardPrototype": 1076464759417936083,
+      "RewardPrototype": 2128420186848694906,
       "EventData": [],
       "EventContext": []
     }
@@ -98279,7 +98285,7 @@
         },
         {
           "ContextType": 4,
-          "Prototype": -2203536453449536461,
+          "Prototype": 236312670623368745,
           "IncludeChildren": false
         }
       ]
@@ -117286,7 +117292,7 @@
           "IncludeChildren": false
         },
         {
-          "Prototype": -1675851919586933761,
+          "Prototype": 5675686977052622287,
           "IncludeChildren": false
         }
       ],
@@ -125039,7 +125045,7 @@
         },
         {
           "ContextType": 7,
-          "Prototype": -7980299942898614864,
+          "Prototype": -6027004161937762156,
           "IncludeChildren": false
         }
       ]
