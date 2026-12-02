@@ -65458,6 +65458,44 @@
     }
   },
   {
+    "Id": 2052,
+    "Enabled": true,
+    "ParentId": 733,
+    "Name": 7082179344201710799,
+    "InProgressStr": 9482964308456257924,
+    "CompletedStr": 0,
+    "RewardStr": 12293993653960645180,
+    "IconPathAssetId": 15095970982191567896,
+    "Score": 30,
+    "CategoryStr": 6439275147348324691,
+    "SubCategoryStr": 6819042967511737383,
+    "DisplayOrder": 72,
+    "VisibleState": 3,
+    "EvaluationType": 1,
+    "EventType": 5,
+    "Threshold": 500,
+    "DependentAchievementId": 0,
+    "UIProgressDisplayOption": 3,
+    "PublishedDateUS": 14865962140000000,
+    "PartyVisible": false,
+    "Context": {
+      "RewardPrototype": 7221879222882934477,
+      "EventData": [
+        {
+          "Prototype": 7402217624752104936,
+          "IncludeChildren": false
+        }
+      ],
+      "EventContext": [
+        {
+          "ContextType": 4,
+          "Prototype": -8887411784638587237,
+          "IncludeChildren": false
+        }
+      ]
+    }
+  },
+  {
     "Id": 2053,
     "Enabled": true,
     "ParentId": 1974,
