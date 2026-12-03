@@ -759,11 +759,11 @@ namespace MHServerEmu.Games.Network
 
             NetMessageSyncTimeReply reply = NetMessageSyncTimeReply.CreateBuilder()
                 .SetGameTimeClientSent(syncTimeRequest.GameTimeClientSent)
-                .SetGameTimeServerReceived(message.GameTimeReceived.Ticks / 10)
-                .SetGameTimeServerSent(Clock.GameTime.Ticks / 10)
+                .SetGameTimeServerReceived(message.GameTimeReceived.TotalMicrosecondsInt())
+                .SetGameTimeServerSent(Clock.GameTime.TotalMicrosecondsInt())
                 .SetDateTimeClientSent(syncTimeRequest.DateTimeClientSent)
-                .SetDateTimeServerReceived(message.DateTimeReceived.Ticks / 10)
-                .SetDateTimeServerSent(Clock.UnixTime.Ticks / 10)
+                .SetDateTimeServerReceived(message.DateTimeReceived.TotalMicrosecondsInt())
+                .SetDateTimeServerSent(Clock.UnixTime.TotalMicrosecondsInt())
                 .SetDialation(1.0f)
                 .SetGametimeDialationStarted(0)
                 .SetDatetimeDialationStarted(0)
@@ -2662,12 +2662,15 @@ namespace MHServerEmu.Games.Network
             var achievementMissionTrackerFilterChange = message.As<NetMessageAchievementMissionTrackerFilterChange>();
             if (!Verify.IsNotNull(achievementMissionTrackerFilterChange)) return;
 
-            int achievementId = (int)achievementMissionTrackerFilterChange.AchievementId;
+            uint achievementId = achievementMissionTrackerFilterChange.AchievementId;
             bool isFiltered = achievementMissionTrackerFilterChange.IsFiltered;
 
             if (!Verify.IsTrue(achievementId != 0)) return;
 
-            Player.Properties[PropertyEnum.MissionTrackerAchievements, achievementId] = isFiltered;
+            AchievementInfo info = AchievementDatabase.Instance.GetAchievementInfoById(achievementId);
+            if (!Verify.IsNotNull(info)) return;
+
+            Player.Properties[PropertyEnum.MissionTrackerAchievements, (int)achievementId] = isFiltered;
         }
 #endif
 

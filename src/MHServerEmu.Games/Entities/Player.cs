@@ -1158,8 +1158,8 @@ namespace MHServerEmu.Games.Entities
             if (!Verify.IsTrue(itemOwner == null || itemOwner == this, $"Player [{this}] is attempting to move item [{item}] owned by another player [{itemOwner}]"))
                 return false;
 
-            Player containerOwner = container.GetOwnerOfType<Player>();
-            if (!Verify.IsTrue(containerOwner == null || containerOwner == this, $"Player [{this}] is attempting to move item [{item}] to container [{container}] owned by another player [{containerOwner}]"))
+            Player containerOwner = container.GetSelfOrOwnerOfType<Player>();
+            if (!Verify.IsTrue(containerOwner == this, $"Player [{this}] is attempting to move item [{item}] to container [{container}] owned by another player [{containerOwner}]"))
                 return false;
 
             if (!Verify.IsTrue(itemOwner == this || containerOwner == this, $"Player [{this}] is attempting to move item [{item}] to container [{container}], and neither of them is owned by this player"))
@@ -1825,6 +1825,7 @@ namespace MHServerEmu.Games.Entities
             if (!Verify.IsTrue(avatarProtoRef != currentAvatar.PrototypeDataRef)) return false;
 
             Avatar avatarToSwitchTo = GetAvatar(avatarProtoRef);
+            if (!Verify.IsNotNull(avatarToSwitchTo)) return false;
 
             SwitchToAvatarFailedReason failReason = SwitchToAvatarFailedReason.eSAFR_Unknown;
             CanSwitchAvatarResult canSwitch = CanSwitchToAvatar(currentAvatar, avatarToSwitchTo, ignoreGameplayRestrictions);
@@ -3886,14 +3887,19 @@ namespace MHServerEmu.Games.Entities
             SendMessage(message);
         }
 
-        public bool SendOpenUIPanel(AssetId panelNameId)
+        public bool SendOpenUIPanel(AssetId panelNameId, int tabIndex = 0)
         {
             if (!Verify.IsTrue(panelNameId != AssetId.Invalid)) return false;
 
             string panelName = GameDatabase.GetAssetName(panelNameId);
             if (!Verify.IsTrue(panelName != "Unknown")) return false;
 
-            NetMessageOpenUIPanel message = NetMessageOpenUIPanel.CreateBuilder().SetPanelName(panelName).Build();
+            NetMessageOpenUIPanel message = NetMessageOpenUIPanel.CreateBuilder()
+                .SetPanelName(panelName)
+#if !(GAME_VERSION_1_52 || GAME_VERSION_1_53)
+                .SetTabIndex((uint)tabIndex)
+#endif
+                .Build();
             SendMessage(message);
 
             return true;
