@@ -31009,8 +31009,8 @@
     "PartyVisible": false,
     "Context": {
       "RewardPrototype": -5125583918845848951,
-      "EventData": null,
-      "EventContext": null
+      "EventData": [],
+      "EventContext": []
     }
   },
   {
@@ -37355,8 +37355,8 @@
     "PartyVisible": false,
     "Context": {
       "RewardPrototype": -5125583918845848951,
-      "EventData": null,
-      "EventContext": null
+      "EventData": [],
+      "EventContext": []
     }
   },
   {
