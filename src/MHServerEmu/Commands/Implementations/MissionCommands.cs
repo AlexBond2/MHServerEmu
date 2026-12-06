@@ -292,7 +292,7 @@ namespace MHServerEmu.Commands.Implementations
             CH08Side3DoomsLethalLegion = 2501316682617396453, // SortOrder: 22
 
             // Act3/Ch09Asgard
-            TRANSCanalRegionToAsgardHub = 11003732653579547, // SortOrder: 0
+            NorwayRemotePathToAsgard = 11063493963688124109, // SortOrder: 1
             CH09Main1AFrostyReception = 309281272960588727, // SortOrder: 10
             CH09Main2BattleForAsgard = 16108375005434616604, // SortOrder: 11
             CH09Main3CityUnderSiege = 17548083398808574668, // SortOrder: 12
